@@ -4,15 +4,15 @@ app = Flask(__name__)
 
 # Menu with prices
 MENU = {
-    "Idly": 10,
-    "Dosa": 40,
-    "Vada": 15,
-    "Pongal": 50,
-    "Sambar Rice": 60,
-    "Curd Rice": 55,
-    "Rasam Rice": 50,
-    "Poori": 45,
-    "Chapathi": 20
+    "Idly": 5,
+    "Dosa": 25,
+    "Vada": 10,
+    "Pongal": 30,
+    "Sambar Rice": 40,
+    "Curd Rice": 35,
+    "Rasam Rice": 20,
+    "Poori": 15,
+    "Chapathi": 15
 }
 
 
@@ -61,4 +61,4 @@ def bill():
 
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(debug=False)
