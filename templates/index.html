@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Menu Billing System</h2>
+
+<form action="/bill" method="POST">
+
+<table>
+
+    <tr>
+        <th>Item</th>
+        <th>Price</th>
+        <th>Quantity</th>
+    </tr>
+
+    {% for item, price in menu.items() %}
+
+    <tr>
+        <td>{{ item }}</td>
+        <td>₹ {{ price }}</td>
+
+        <td>
+            <input
+                type="number"
+                name="{{ item }}"
+                min="0"
+                value="0">
+        </td>
+    </tr>
+
+    {% endfor %}
+
+</table>
+
+<br>
+
+<button type="submit">
+    Generate Bill
+</button>
+
+</form>
+
+{% endblock %}

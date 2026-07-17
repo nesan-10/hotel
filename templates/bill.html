@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2>Customer Bill</h2>
+
+<table>
+
+    <tr>
+        <th>Item</th>
+        <th>Price</th>
+        <th>Quantity</th>
+        <th>Total</th>
+    </tr>
+
+    {% for item in items %}
+
+    <tr>
+        <td>{{ item.name }}</td>
+        <td>₹{{ item.price }}</td>
+        <td>{{ item.quantity }}</td>
+        <td>₹{{ item.total }}</td>
+    </tr>
+
+    {% endfor %}
+
+</table>
+
+<br>
+
+<h3>Subtotal : ₹ {{ subtotal }}</h3>
+
+<h3>GST (5%) : ₹ {{ gst }}</h3>
+
+<h2>Grand Total : ₹ {{ grand_total }}</h2>
+
+<br>
+
+<a href="/">
+    <button>New Bill</button>
+</a>
+
+{% endblock %}
